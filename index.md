@@ -6,9 +6,8 @@ I am an Advisor and Research Fellow at the [Consumer Finance Institute](https://
 <!-- # You can use the [editor on GitHub](https://github.com/nathanblascak/nathanblascak.github.io/edit/master/index.md) to maintain and preview the content for your website in Markdown files. -->
 
 <!-- # Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files. -->
-
-[Research](https://nathanblascak.github.io/research)  
-<a href="https://github.com/nathanblascak/nathanblascak.github.io/raw/master/_assets/Blascak_CV_Mar2026.pdf" download>CV</a> (Version: March 2026)
+ 
+<a href="https://github.com/nathanblascak/nathanblascak.github.io/raw/master/_assets/Blascak_CV_Nov2026.pdf" download>CV</a> (Version: November 2026)
 
 [IDEAS/RePeC](https://ideas.repec.org/f/pbl221.html)  
 [Google Scholar](https://scholar.google.com/citations?user=ZnduPykAAAAJ&hl=en&oi=ao)
